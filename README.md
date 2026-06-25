@@ -81,7 +81,7 @@ python crawl_json.py
 
 这种方式适合招聘网站存在可直接请求的接口时使用。相比页面爬取，接口方式通常更加稳定，但需要先分析网页请求，找到对应的 JSON 接口地址和参数。
 
-爬取到的职位url一般放在job_url文件夹中
+爬取到的职位url一般放在jobs_url文件夹中
 
 ## 第二步：抓取职位详情内容
 
@@ -185,7 +185,7 @@ python job_rate.py
 1. 使用 crawl_url.py 或 crawl_json.py 抓取职位 URL
 2. 使用 crawl_content.py 抓取职位详情信息
 3. 使用 job_rate.py 对岗位信息进行打分
-4. 将结果保存到 rate_data 目录
+4. 将相应结果保存到相应的目录下（jobs_url和jobs文件夹，需要运行代码后创建）
 ```
 
 ## 作者
