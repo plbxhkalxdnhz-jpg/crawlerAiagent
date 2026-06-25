@@ -17,10 +17,10 @@
 crawlerAiagent/
 ├── 配置文件/
 │   └── next_page.txt          # 下一页按钮相关配置
-├── rate_data/                 # 数据保存目录
-├── cluster20260427.txt        # 聚类或文本相关数据文件
+├── rate_data/                 # 打分数据保存目录
+├── cluster20260427.txt        # 打分指标
 ├── next_page.txt              # 下一页配置文件
-├── crawl_url.py               # 抓取职位 URL 的主要脚本
+├── crawl_url.py               # 抓取职位 URL 的主要脚本（主要）
 ├── crawl_json.py              # 通过 JSON 接口抓取职位 URL 的脚本
 ├── crawl_content.py           # 根据职位 URL 抓取岗位详细信息
 ├── job_rate.py                # 对岗位信息进行打分
