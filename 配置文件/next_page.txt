@@ -1,0 +1,38 @@
+Pfizer: '#next-page'
+Roche: '[key="nextPaginationText"]'
+AstraZeneca: '.pagination-paging .next'
+Novartis:  'a[rel="next"]'
+Bristol Myers Squibb: 'button[class*="pagination-module_pagination-next"]'
+Eli Lilly and Company: '[data-ph-at-id="pagination-next-link"]'
+Sanofi: ".next"
+GSK: ".mat-paginator-navigation-next"
+Takeda Pharmaceutical Company: ".next"
+Gilead Sciences: 
+Teva Pharmaceutical Industries:
+CSL Limited:
+Regeneron Pharmaceuticals: 'a[aria-label="Next page"]'
+Amgen: '.pagination a.next'
+viatris: '[data-uxi-element-id="next"]'
+Merck KGaA: 'a[data-ph-at-id="pagination-next-link"]'
+Boehringer Ingelheim: 'button.control-button[aria-label*="Next page"]'
+Merck: '[data-ph-at-id="pagination-next-link"]' 
+
+Elanco Animal Health: '[data-uxi-element-id="next"]'
+Stryker Corporation: 'a[aria-label="Next Page"]'
+Jacobs Solutions Inc: 'a[aria-label*="Next Page"]'
+Arcadis NV: 'button[class*="pagination-module_pagination-next"]'
+Exxon Mobil Corp: '.paginationItemLast'
+Salesforce Inc: 'a[aria-label="Next page"]'
+Abbott: '.icon.icon-arrow-right'
+Corteva Agriscience: 'button[aria-label="后续职位"]'
+Fresenius Kabi: '//button[text()=">"]'
+Thermo Fisher Scientific: '[data-ph-at-id="pagination-next-link"]'
+Agilent Technologies: '[data-uxi-element-id="next"]'
+GE HealthCare: '[data-ph-at-id="pagination-next-link"]'
+United Health Group: '.next'
+Reckitt Benckiser: 'a[title="Last Page"]'
+Intuitive Surgical: 'a[aria-label="Next page"]'
+dsm-firmenich: 'button[aria-label="后续职位"]'
+Corning: 'a[title="Last Page"]'
+WSP Global Inc: '.pagenext'
+Danaher (Cepheid): '[data-ph-at-id="pagination-next-link"]'
