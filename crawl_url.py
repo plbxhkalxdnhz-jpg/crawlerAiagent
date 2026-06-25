@@ -6,7 +6,7 @@ from google.genai import types
 
 # 正确的全局配置方式：初始化 Client
 client = genai.Client(
-    api_key="AIzaSyAf_lSh4HbADq1tAo54Uagrm8Y7bZGVsPI"
+    api_key="xxxxxxxxxxxxxx"
 )
 
 async def fetch_job_regex(url_list: list) -> dict:
@@ -125,7 +125,7 @@ async def scrape_company_jobs(company_name, start_url):
             # 5. 等待页面上的职位列表“更新”完成
             await page.wait_for_load_state("networkidle")
             await page.wait_for_timeout(20000)  # 稍微等待DOM渲染
-        next_selector = '#next-page'
+        next_selector = '#next-page' #！！！⚠️：不同公司需要修改！！！
         # 2. 开始循环提取和翻页
         page_num = 1
         job_num = 0
@@ -295,7 +295,7 @@ async def save_results(company_name, all_jobs):
         print(f"已保存完整文件: {file_path}, 包含 {len(all_jobs)} 条数据")
 
 async def main():
-    # 全球前20大药企招聘网址列表
+    #！！！注意⚠️：这里一次只选1家公司爬取！！！
     companies = [
         # {"name": "pfizer", "url": "https://www.pfizer.com/about/careers/search-results?langcode=en&keywords=scientist&count=10&sort=latest"},
         # {"name": "roche", "url": "https://careers.roche.com/global/en/search-results?keywords=scientist"},

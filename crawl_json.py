@@ -331,7 +331,7 @@ def get_bgi_job_urls(company_name, keyword):
     save_results(company_name, job_urls)
 
 if __name__ == "__main__":
-    # 每次运行只能爬取一家公司
+    # ！！！注意⚠️：每次运行只能爬取一家公司！！！
     # get_novo_job_url()
     # get_bayer_job_url()
     get_bgi_job_urls("BGI", "scientist")

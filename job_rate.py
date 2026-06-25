@@ -105,7 +105,7 @@ class RateInfo(BaseModel):
 # ================= 1. 配置区域 =================
 # 正确的全局配置方式：在初始化 Client 时设置 http_options
 client = genai.Client(
-    api_key="AIzaSyAf_lSh4HbADq1tAo54Uagrm8Y7bZGVsPI"
+    api_key="xxxxxxxxxxx"
 )
 
 # ================= 2. 读取文件 =================
@@ -202,7 +202,7 @@ def score_job(job_description):
 if __name__ == "__main__":
     results = []
     rate_fail_jobs = []
-    # 换其他公司需要改这里
+    # ！！！注意⚠️：不同公司需要修改！！！
     company_name = 'Medtronic'
     # company_name = 'sheet1'
     for index, row in jobs_df.iterrows():
@@ -223,7 +223,7 @@ if __name__ == "__main__":
     # 保存为新的表格（需要你自己命名）
     output_df = pd.DataFrame(results)
     base_dir = Path(__file__).resolve().parent
-    # 修改为当前打分的公司名
+    # ！！！注意⚠️：修改为当前打分的公司名！！！
     file_path = base_dir / "rate_data" / "Medtronic.xlsx"
     # 确保 rate_data 文件夹存在
     file_path.parent.mkdir(parents=True, exist_ok=True)
@@ -254,5 +254,6 @@ if __name__ == "__main__":
     failed_jobs_df = pd.DataFrame(rate_fail_jobs)
     now = datetime.now()
     month_day = now.strftime('%m%d')
+    # 打分失败的结果在这，你需要及时进行重新打分
     failed_jobs_df.to_excel(f'rate_data/rate_fail_jobs_{month_day}.xlsx', index=False, engine="openpyxl")
     print("打分完成，结果已保存！")

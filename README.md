@@ -68,7 +68,7 @@ python crawl_url.py
 
 ```python
 next_selector = '#next-page' #！！！⚠️：不同公司需要修改！！！
-你需要按照配置文件中的next_page.txt文件中查找，如果没有可以填写任意的
+# 你需要按照配置文件中的next_page.txt文件中查找，如果没有可以填写任意的
 ```
 
 #### 方式二：使用 `crawl_json.py`
@@ -81,7 +81,7 @@ python crawl_json.py
 
 这种方式适合招聘网站存在可直接请求的接口时使用。相比页面爬取，接口方式通常更加稳定，但需要先分析网页请求，找到对应的 JSON 接口地址和参数。
 
-爬取到的职位url一般放在jobs_url文件夹中
+爬取到的职位url一般放在jobs_url文件夹中（运行后会创建）
 
 ## 第二步：抓取职位详情内容
 
@@ -96,7 +96,7 @@ python crawl_content.py
 
 具体字段以脚本中的提取逻辑为准。
 
-爬取到的职位信息一般放在jobs文件夹中
+爬取到的职位信息一般放在jobs文件夹中，爬取失败的url会存放在fail_jobs_url文件夹中（运行后会创建）
 
 ## 第三步：岗位信息打分
 

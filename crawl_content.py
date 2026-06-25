@@ -14,7 +14,7 @@ import time
 # ================= 配置区域 =================
 # 正确的全局配置方式：初始化 Client
 client = genai.Client(
-    api_key="AIzaSyAf_lSh4HbADq1tAo54Uagrm8Y7bZGVsPI"
+    api_key="xxxxxxxxxxxxx"
 )
 
 
@@ -173,7 +173,7 @@ def analyze_job_with_gemini(url, html_content):
     """调用 Gemini 处理信息"""
 
     # 通用的 Prompt
-    # 对某些公司进行特殊的prompt处理，对于获取job_id
+    # ！！！注意⚠️：对某些公司进行特殊的prompt处理，对于获取job_id！！！
     # Stryker Corporation: looking for 'Req ID',
     # AECOM: looking for 'ReqID',
     prompt = f"""
@@ -347,6 +347,7 @@ def clean_illegal_chars(text):
 if __name__ == "__main__":
     # 在这里输入你的职位详情 URL 列表
     all_jobs_url = []
+    #！！！注意⚠️：不同公司需要修改！！！
     company_name = "Medtronic"
     # ！！！注意⚠️：处理未爬取成功的职位内容请注释下面这行代码，并把下面第二行代码注释出来！！！
     # file_path = os.path.join('jobs_url', f'{company_name}_jobs.txt')
